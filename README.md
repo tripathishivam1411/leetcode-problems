@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [2262-total-appeal-of-a-string](https://github.com/tripathishivam1411/leetcode-problems/tree/master/2262-total-appeal-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/tripathishivam1411/leetcode-problems/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
@@ -26,9 +27,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [2262-total-appeal-of-a-string](https://github.com/tripathishivam1411/leetcode-problems/tree/master/2262-total-appeal-of-a-string) |
 | [3894-traffic-signal-color](https://github.com/tripathishivam1411/leetcode-problems/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/tripathishivam1411/leetcode-problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2262-total-appeal-of-a-string](https://github.com/tripathishivam1411/leetcode-problems/tree/master/2262-total-appeal-of-a-string) |
 <!---LeetCode Topics End-->
