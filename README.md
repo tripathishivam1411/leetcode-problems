@@ -37,4 +37,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2262-total-appeal-of-a-string](https://github.com/tripathishivam1411/leetcode-problems/tree/master/2262-total-appeal-of-a-string) |
+## Database
+|  |
+| ------- |
+| [1068-product-sales-analysis-i](https://github.com/tripathishivam1411/leetcode-problems/tree/master/1068-product-sales-analysis-i) |
 <!---LeetCode Topics End-->
