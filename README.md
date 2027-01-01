@@ -66,4 +66,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/tripathishivam1411/leetcode-problems/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/tripathishivam1411/leetcode-problems/tree/master/0229-majority-element-ii) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/tripathishivam1411/leetcode-problems/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/tripathishivam1411/leetcode-problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
