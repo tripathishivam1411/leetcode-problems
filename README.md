@@ -5,18 +5,21 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/tripathishivam1411/leetcode-problems/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/tripathishivam1411/leetcode-problems/tree/master/0229-majority-element-ii) |
 | [3842-toggle-light-bulbs](https://github.com/tripathishivam1411/leetcode-problems/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/tripathishivam1411/leetcode-problems/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/tripathishivam1411/leetcode-problems/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/tripathishivam1411/leetcode-problems/tree/master/0229-majority-element-ii) |
 | [2262-total-appeal-of-a-string](https://github.com/tripathishivam1411/leetcode-problems/tree/master/2262-total-appeal-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/tripathishivam1411/leetcode-problems/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/tripathishivam1411/leetcode-problems/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/tripathishivam1411/leetcode-problems/tree/master/0229-majority-element-ii) |
 | [3842-toggle-light-bulbs](https://github.com/tripathishivam1411/leetcode-problems/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
 |  |
@@ -57,8 +60,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/tripathishivam1411/leetcode-problems/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/tripathishivam1411/leetcode-problems/tree/master/0229-majority-element-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/tripathishivam1411/leetcode-problems/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/tripathishivam1411/leetcode-problems/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
